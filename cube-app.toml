@@ -1,0 +1,5 @@
+# How the Cube runs this app (playbooks/new-app/environment.md): the Runner starts it with PORT and BASE_PATH set and
+# checks GET /health; the Cube's CI runs test from a clean copy, builds the Dockerfile and runs the image under another
+# BASE_PATH. Standard library only, so there is nothing to set up.
+start = "python3 -m app"
+test = "python3 -m unittest discover -s tests -v"
